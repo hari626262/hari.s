@@ -1,0 +1,2 @@
+# hari.s
+WE ARE LEARNING MERN WITH AI
